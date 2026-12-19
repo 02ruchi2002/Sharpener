@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form id="form" onsubmit="handleSubmit(event)">
+        <h2>Add a Review</h2>
+        <br>
+        <label for="name">Company Name:</label>
+        <input id="name" type="text" name="name">
+        <br>
+        <label for="pros">Pros:</label>
+        <input id="pros" type="text" name="pros">
+        <br>
+        <label for="cons">Cons:</label>
+        <input id="cons" type="text" name="cons">
+        <br>
+        <label for="rating">Rating</label>
+        <input id="rating" type="number" name="rating" min="1" max="5">
+        <br>
+        <button id="submitBtn" type="submit">Submit Review</button>
+    </form>
+    <br>
+    <div>
+        <div>
+            <input type="text" name="name" placeholder="Search Company Name" id="companyNameInput">
+            <button type="button" onclick="handleSubmit(event)">Submit</button>
+        </div>
+        <div>
+            <h3>Company Review</h3>
+            <ul id="ul"></ul>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="index.js"></script>
+</body>
+
+</html>
